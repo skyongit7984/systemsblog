@@ -289,7 +289,7 @@ body {
     grid-column: 2;
 
     min-width: 0;
-    height: 100vh;
+    height: 120vh;
 
     padding: 60px 70px;
 
@@ -1125,8 +1125,8 @@ body {
 
     .content-feed {
         width: 100%;
-        height: auto;
-        min-height: auto;
+        height: 105%;
+        min-height: 100px;
     }
 
     .post-page {
